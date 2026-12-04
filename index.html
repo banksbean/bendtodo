@@ -78,6 +78,8 @@
   .row2 label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
   .row2 input { width: auto; accent-color: var(--accent); }
   .row2 button { margin-left: auto; }
+  .row2 select { width: auto; padding: 5px 8px; font-size: .9rem; }
+  .row2 select.active { border-color: var(--accent); color: var(--accent); font-weight: 600; }
   main { max-width: 920px; margin: 0 auto; padding: 8px 20px 60px; }
   h2 { font-size: .92rem; margin: 24px 0 8px; color: var(--accent); font-weight: 700;
     text-transform: uppercase; letter-spacing: .05em; }
@@ -156,6 +158,19 @@
   <div class="multi" id="m-town"></div>
   <div class="multi" id="m-venue"></div>
   <div class="row2">
+    <select id="preset" aria-label="Filter presets">
+      <option value="">Presets</option>
+      <option value="free-bend">Free in Bend</option>
+      <option value="music-bend">Music in Bend</option>
+      <option value="weekend">This weekend</option>
+      <option value="free-weekend">Free this weekend</option>
+      <option value="today">Today</option>
+      <option value="outdoors">Outdoors &amp; snow</option>
+      <option value="stage">Film, theater &amp; comedy</option>
+      <option value="arts">Arts &amp; making</option>
+      <option value="learning">Talks &amp; learning</option>
+      <option value="outside-bend">Outside Bend</option>
+    </select>
     <label><input type="checkbox" id="free"> Free only</label>
     <div class="seg" role="radiogroup" aria-label="Recurring">
       <button type="button" data-rec="one" aria-pressed="true">One-off</button><button type="button" data-rec="all" aria-pressed="false">All</button><button type="button" data-rec="rec" aria-pressed="false">Recurring</button>
@@ -274,6 +289,7 @@ function inRange(e, mode, today) {
   return e.date <= addDays(today, parseInt(mode, 10));
 }
 function render() {
+  if (typeof syncPreset === "function" && EVENTS.length) syncPreset();
   renderBanner();
   if (VIEW === "saved") { renderSaved(); return; }
   const today = todayISO();
@@ -602,14 +618,56 @@ $("list").addEventListener("click", ev => {
   const v = ev.target.closest("[data-save]"); if (v) toggleSave(FILTERED[+v.dataset.save]);
 });
 ["q", "when", "free"].forEach(id => $(id).addEventListener("input", render));
-$("reset").addEventListener("click", () => {
+$("reset").addEventListener("click", () => { clearFilters(); render(); });
+
+/* ---------- filter presets (each one sets the regular filters; nothing hidden) ---------- */
+const PRESETS = {
+  "free-bend": { town: ["Bend"], free: true },
+  "music-bend": { group: ["Music"], town: ["Bend"] },
+  "weekend": { when: "weekend" },
+  "free-weekend": { when: "weekend", free: true },
+  "today": { when: "today" },
+  "outdoors": { group: ["Outdoors & Snow"] },
+  "stage": { group: ["Film & Stage"] },
+  "arts": { group: ["Making & Arts"] },
+  "learning": { group: ["Talks & Learning"] },
+  "outside-bend": { town: () => [...new Set(EVENTS.map(e => e.town).filter(t => t && t !== "Bend"))] },
+};
+let PRESET_KEY = null;
+function filterKey() {
+  return JSON.stringify([$("q").value, $("when").value, $("free").checked, REC,
+    ...Object.keys(SEL).map(f => [...SEL[f]].sort())]);
+}
+function clearFilters() {
   $("q").value = ""; $("when").value = "all"; $("free").checked = false;
   setRec("one");
   Object.keys(SEL).forEach(f => {
     SEL[f].clear(); $("m-" + f).querySelectorAll("input[type=checkbox]").forEach(c => c.checked = false); setLabel(f);
   });
+}
+function applyPreset(name) {
+  const p = PRESETS[name];
+  clearFilters();
+  if (p) {
+    if (p.when) $("when").value = p.when;
+    if (p.free) $("free").checked = true;
+    Object.keys(SEL).forEach(f => {
+      if (!p[f]) return;
+      (typeof p[f] === "function" ? p[f]() : p[f]).forEach(v => SEL[f].add(v));
+      $("m-" + f).querySelectorAll("input[type=checkbox]").forEach(c => c.checked = SEL[f].has(c.value));
+      setLabel(f);
+    });
+  }
+  if (VIEW === "saved") setView("all");
+  PRESET_KEY = p ? filterKey() : null;
   render();
-});
+}
+function syncPreset() {
+  const sel = $("preset");
+  if (sel.value && filterKey() !== PRESET_KEY) { sel.value = ""; PRESET_KEY = null; }
+  sel.classList.toggle("active", !!sel.value);
+}
+$("preset").addEventListener("change", ev => applyPreset(ev.target.value));
 
 fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   EVENTS = data.events || [];
