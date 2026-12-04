@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:29-08:00",
- "count": 579,
+ "updated": "2026-12-04T07:03-08:00",
+ "count": 636,
  "events": [
   {
    "date": "2026-12-04",
@@ -402,6 +402,19 @@
   },
   {
    "date": "2026-12-04",
+   "title": "3rd Annual Festival of Trees",
+   "category": "Holiday",
+   "group": "Other",
+   "town": "Madras",
+   "when": "Fri 5:30 p.m.",
+   "source": "Visit Central Oregon",
+   "link": "https://www.madraschamber.com/community-event-calendar.html#!event/2026/12/4/3rd-annual-festival-of-trees",
+   "start": "17:30",
+   "end": "19:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-04",
    "title": "Holiday Music Series with Beverly Anderson",
    "category": "Live Music",
    "group": "Music",
@@ -425,7 +438,7 @@
    "when": "Fri 6-9 p.m.",
    "venue": "Northwest Bend neighborhoods",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24386800",
+   "link": "https://bendoregon.gov/event/bend-fire-santa-express-in-northwest-bend-3/",
    "start": "18:00",
    "end": "21:00",
    "recurring": false
@@ -484,7 +497,7 @@
    "when": "Fri 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394475",
+   "link": "https://www.bendticket.com/e/3-mics-one-stage-three-mics-three-kinds-of-comedy",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -499,7 +512,7 @@
    "when": "Fri 7 p.m.",
    "venue": "The Belfry",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394473",
+   "link": "https://belfryevents.com/event/reb-and-the-good-news/",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -529,7 +542,7 @@
    "when": "Fri 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394470",
+   "link": "https://www.bendticket.com/e/the-meteors-english-psychobilly-pioneers-guests",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -784,6 +797,20 @@
   },
   {
    "date": "2026-12-05",
+   "title": "Festival of Trees (daytime community event and evening gala)",
+   "category": "Holiday / Fundraiser",
+   "group": "Social & Networking",
+   "town": "Redmond",
+   "when": "Sat 10 a.m. (gala 5 p.m.)",
+   "venue": "Deschutes County Fair & Expo",
+   "source": "Deschutes County Expo",
+   "link": "https://expo.deschutes.org/events/2026/festival-of-trees",
+   "start": "10:00",
+   "end": "12:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
    "title": "First Annual Christmas Tree Lighting",
    "category": "Seasonal",
    "group": "Markets & Seasonal",
@@ -900,6 +927,20 @@
   },
   {
    "date": "2026-12-05",
+   "title": "Holiday Sip & Shop",
+   "category": "Market",
+   "group": "Markets & Seasonal",
+   "town": "Redmond",
+   "when": "Sat 11 a.m.",
+   "venue": "Wild Ride Brewing",
+   "source": "Visit Central Oregon",
+   "link": "https://www.wildridebrew.com/events",
+   "start": "11:00",
+   "end": "13:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
    "title": "Mary, Mother of Contemplatives",
    "category": "Talk / Spiritual",
    "group": "Talks & Learning",
@@ -952,9 +993,23 @@
    "when": "Sat 12-2 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24391655",
+   "link": "https://www.bendteal.com/event-details/stained-glass-christmas-star-2",
    "start": "12:00",
    "end": "14:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Sunriver Wine & Cuisine Stroll",
+   "category": "Food & Drink",
+   "group": "Food & Drink",
+   "town": "Sunriver",
+   "when": "Sat 1 p.m.",
+   "venue": "Sunriver Resort",
+   "source": "Visit Central Oregon",
+   "link": "https://www.sunriverresort.com/holidays-events/traditions",
+   "start": "13:00",
+   "end": "15:00",
    "recurring": false
   },
   {
@@ -998,6 +1053,21 @@
    "link": "https://community.bendsource.com/bend/Event?oid=24401247",
    "start": "14:30",
    "end": "18:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Will Leather Goods 1 Year Anniversary",
+   "category": "Shopping / Party",
+   "group": "Making & Arts",
+   "town": "Bend",
+   "price": "Free",
+   "when": "Sat 3 p.m.",
+   "venue": "Old Mill District",
+   "source": "Visit Bend",
+   "link": "https://visitbend.com/event/will-leather-goods-1-year-anniversary/",
+   "start": "15:00",
+   "end": "17:00",
    "recurring": false
   },
   {
@@ -1173,7 +1243,7 @@
    "when": "Sat 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394479",
+   "link": "https://www.bendticket.com/e/keenan-trevon",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -1203,7 +1273,7 @@
    "when": "Sat 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394481",
+   "link": "https://www.bendticket.com/e/the-tuesday-theory-a-band-called-wade-ephixis",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -1293,6 +1363,18 @@
   },
   {
    "date": "2026-12-05",
+   "title": "Lake Creek Lodge Holiday Festivities",
+   "category": "Holiday",
+   "group": "Other",
+   "town": "Camp Sherman",
+   "when": "Sat",
+   "venue": "Lake Creek Lodge",
+   "source": "Visit Central Oregon",
+   "link": "https://www.madraschamber.com/community-event-calendar.html#!event/2026/12/5/lake-creek-lodge-holiday-festivities",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
    "title": "Micah Peterson: Greenwood Concert Series",
    "category": "Live Music",
    "group": "Music",
@@ -1302,6 +1384,17 @@
    "venue": "Backporch Coffee Roasters (Greenwood)",
    "source": "Source Weekly calendar",
    "link": "https://community.bendsource.com/bend/Event?oid=24392453",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-05",
+   "title": "The MBSEF Snowball",
+   "category": "Fundraiser",
+   "group": "Social & Networking",
+   "town": "Bend",
+   "when": "Sat",
+   "source": "Visit Central Oregon",
+   "link": "https://mbsef.org/snowball/",
    "recurring": false
   },
   {
@@ -1326,7 +1419,7 @@
    "when": "Sun 9-10 a.m. & 11:30 a.m.-12:30 p.m.",
    "venue": "McMenamins Old St. Francis School",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24369617",
+   "link": "https://www.mcmenamins.com/events/279269-breakfast-with-santa",
    "start": "09:00",
    "end": "10:00",
    "recurring": false
@@ -1400,7 +1493,7 @@
    "when": "Sun 10 a.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396034",
+   "link": "https://www.bendteal.com/event-details/hydro-dipping-ornaments-and-cards-playshop",
    "start": "10:00",
    "end": "12:00",
    "recurring": false
@@ -1518,7 +1611,7 @@
    "when": "Sun 12-2 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396036",
+   "link": "https://www.bendteal.com/event-details/winter-wreath-watercolor",
    "start": "12:00",
    "end": "14:00",
    "recurring": false
@@ -1591,10 +1684,10 @@
    "when": "Sun 4 p.m.",
    "venue": "Old Mill District",
    "source": "Bend Buzz newsletter",
-   "link": "https://bendbuzz.beehiiv.com/p/all-the-holiday-things",
+   "link": "https://www.oldmilldistrict.com/event/menorah-lighting/",
    "start": "16:00",
    "end": "18:00",
-   "recurring": true
+   "recurring": false
   },
   {
    "date": "2026-12-06",
@@ -1606,7 +1699,7 @@
    "when": "Sun 4-6 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396038",
+   "link": "https://www.bendteal.com/event-details/winter-whimsy-paint-n-sip",
    "start": "16:00",
    "end": "18:00",
    "recurring": false
@@ -1636,7 +1729,7 @@
    "when": "Sun 6-7:30 p.m.",
    "venue": "Pine and Prism Wellness",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24362837",
+   "link": "https://www.stepintostillness.org/calendar-events/reiki-sound-bath-cwy2j-9dkh6",
    "start": "18:00",
    "end": "19:30",
    "recurring": false
@@ -1696,7 +1789,7 @@
    "when": "Sun 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394485",
+   "link": "https://www.bendticket.com/e/orhun-timur-golden-ticket-winning-comedian-alumni",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -1741,7 +1834,7 @@
    "when": "Mon 12-2 p.m.",
    "venue": "Central Library",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24378172",
+   "link": "https://dpl.libnet.info/event/17358670",
    "start": "12:00",
    "end": "14:00",
    "recurring": false
@@ -1801,7 +1894,7 @@
    "when": "Mon 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396040",
+   "link": "https://www.bendteal.com/event-details/make-your-own-menorah-during-hanukkah",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -1846,7 +1939,7 @@
    "when": "Mon 6:30-7:30 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396042",
+   "link": "https://www.bendteal.com/event-details/polaroid-photo-pressed-flower-frame-3",
    "start": "18:30",
    "end": "19:30",
    "recurring": false
@@ -2042,7 +2135,7 @@
    "when": "Tue 5:30-7:30 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396044",
+   "link": "https://www.bendteal.com/event-details/multi-medium-winter-holiday-cards-2",
    "start": "17:30",
    "end": "19:30",
    "recurring": false
@@ -2087,7 +2180,7 @@
    "when": "Tue 6-8 p.m.",
    "venue": "Sunriver Brewing Eastside",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24374871",
+   "link": "https://hoodoo.com/event/wintervention-sunriver-brewing-eastside-bend-oregon/2026-12-08/",
    "start": "18:00",
    "end": "20:00",
    "recurring": true
@@ -2349,7 +2442,7 @@
    "when": "Wed 5:30-7:30 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396048",
+   "link": "https://www.bendteal.com/event-details/artisan-bath-bombs-2",
    "start": "17:30",
    "end": "19:30",
    "recurring": false
@@ -2469,7 +2562,7 @@
    "when": "Wed 7 p.m.",
    "venue": "Tower Theatre",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24312643",
+   "link": "https://sunrivermusic.org/rocktheholidays/",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -2636,6 +2729,20 @@
    "recurring": false
   },
   {
+   "date": "2026-12-10",
+   "title": "Ineffable: Volume 8 Launch Party",
+   "category": "Beer",
+   "group": "Other",
+   "town": "Bend",
+   "when": "Thu 4 p.m.",
+   "venue": "Crux Fermentation Project",
+   "source": "Visit Bend",
+   "link": "https://visitbend.com/event/ineffable-volume-8-launch-party/",
+   "start": "16:00",
+   "end": "18:00",
+   "recurring": false
+  },
+  {
    "title": "Soak & Sip at Flux",
    "category": "Wellness",
    "group": "Wellness & Fitness",
@@ -2681,6 +2788,21 @@
   },
   {
    "date": "2026-12-10",
+   "title": "Grand Champagne Tasting",
+   "category": "Wine",
+   "group": "Other",
+   "town": "Bend",
+   "price": "$15",
+   "when": "Thu 4:30 p.m.",
+   "venue": "Viaggio Wine Merchant",
+   "source": "Visit Bend",
+   "link": "https://visitbend.com/event/grand-champagne-tasting/",
+   "start": "16:30",
+   "end": "18:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-10",
    "title": "Art from the Heart: HUEliday",
    "category": "Art / Benefit",
    "group": "Making & Arts",
@@ -2703,7 +2825,7 @@
    "when": "Thu 5:30-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396050",
+   "link": "https://www.bendteal.com/event-details/beaded-earrings-3",
    "start": "17:30",
    "end": "20:00",
    "recurring": false
@@ -2718,7 +2840,7 @@
    "when": "Thu 6-8 p.m.",
    "venue": "Sunriver Brewing Redmond",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24378101",
+   "link": "https://hoodoo.com/event/wintervention-sunriver-brewing-redmond-or/",
    "start": "18:00",
    "end": "20:00",
    "recurring": true
@@ -2780,7 +2902,7 @@
    "link": "https://community.bendsource.com/bend/Event?oid=24398894",
    "start": "18:00",
    "end": "20:00",
-   "recurring": false
+   "recurring": true
   },
   {
    "title": "Suttle Lodge Fireside Concert Series",
@@ -2837,7 +2959,7 @@
    "when": "Thu 8 p.m.",
    "venue": "Craft Kitchen and Brewery",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414689",
+   "link": "https://www.bendticket.com/e/the-cliteratti-of-comedy-craft",
    "start": "20:00",
    "end": "22:00",
    "recurring": false
@@ -2886,6 +3008,19 @@
   },
   {
    "date": "2026-12-11",
+   "title": "Central Oregon Locavore Holiday Gift Faire",
+   "category": "Market",
+   "group": "Markets & Seasonal",
+   "town": "Bend",
+   "when": "Fri 4 p.m. (+Dec 12)",
+   "source": "Visit Central Oregon",
+   "link": "https://centraloregonlocavore.org/holiday-gift-faire/",
+   "start": "16:00",
+   "end": "18:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-11",
    "title": "Holiday Lights Paddle Parade",
    "category": "Outdoors / Seasonal",
    "group": "Outdoors & Snow",
@@ -2893,8 +3028,22 @@
    "when": "Fri 4-7 p.m.",
    "venue": "Tumalo Creek Kayak & Canoe",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24404799",
+   "link": "https://www.oldmilldistrict.com/event/tumalo-creek-holiday-lights-paddle-parade-2026/",
    "start": "16:00",
+   "end": "19:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Christmas Concert: Motel Kalifornia",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Terrebonne",
+   "when": "Fri 5 p.m.",
+   "venue": "Faith Hope & Charity Vineyards",
+   "source": "Visit Central Oregon",
+   "link": "https://www.faithhopeandcharityevents.com/event-center",
+   "start": "17:00",
    "end": "19:00",
    "recurring": false
   },
@@ -2922,7 +3071,7 @@
    "when": "Fri 5:30-7:30 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396052",
+   "link": "https://www.bendteal.com/event-details/christmas-ornaments-watercolor",
    "start": "17:30",
    "end": "19:30",
    "recurring": false
@@ -2937,10 +3086,53 @@
    "when": "Fri 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396054",
+   "link": "https://www.bendteal.com/event-details/ceramic-bird-house",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Live Nativity",
+   "category": "Holiday",
+   "group": "Other",
+   "town": "Bend",
+   "price": "Free",
+   "when": "Fri 6 p.m.",
+   "venue": "Faith Christian Center",
+   "source": "Visit Bend",
+   "link": "https://facebook.com/events/s/live-nativity/1509044187748776/",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Standup Comedy Showcase @ Spoons",
+   "category": "Comedy",
+   "group": "Film & Stage",
+   "town": "Sisters",
+   "when": "Fri 6 p.m.",
+   "venue": "Spoons Restaurant",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/standup-comedy-showcase-spoons",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Sun Dive & Travis Ehrenstrom",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri 6 p.m.",
+   "venue": "The Open Arts Center",
+   "source": "Visit Central Oregon",
+   "link": "https://www.theopenartscenter.org/events",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": true
   },
   {
    "date": "2026-12-11",
@@ -3055,7 +3247,19 @@
    "when": "Fri-Sat",
    "venue": "Powell Butte Community Center",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24365240",
+   "link": "https://www.pbcommunitycenter.com/index.php/christmas-in-powell-butte",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cold Springs Resort Annual Christmas Celebration",
+   "category": "Holiday",
+   "group": "Other",
+   "town": "Camp Sherman",
+   "when": "Fri (+Dec 12)",
+   "venue": "Cold Springs Resort",
+   "source": "Visit Central Oregon",
+   "link": "https://www.coldspringsresort.com/Annual-Events-.html",
    "recurring": false
   },
   {
@@ -3108,7 +3312,7 @@
    "when": "Sat 9-11 a.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24396056",
+   "link": "https://www.bendteal.com/event-details/cermics-bowls-and-life-goals",
    "start": "09:00",
    "end": "11:00",
    "recurring": false
@@ -3137,7 +3341,7 @@
    "when": "Sat 10 a.m.-9 p.m.",
    "venue": "Hanai",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24369889",
+   "link": "https://www.soultrip.co/gatherings/p/bend-solstice-festival",
    "start": "10:00",
    "end": "21:00",
    "recurring": false
@@ -3185,6 +3389,21 @@
    "link": "https://community.bendsource.com/bend/Event?oid=24388554",
    "start": "11:00",
    "end": "14:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Speakeasy Christmas Market at Gompers Distillery",
+   "category": "Market",
+   "group": "Markets & Seasonal",
+   "town": "Redmond",
+   "price": "Free",
+   "when": "Sat 11 a.m.",
+   "venue": "Gompers Distillery & Speakeasy",
+   "source": "Visit Bend",
+   "link": "https://gompersdistillery.com/gompers-speakeasy/",
+   "start": "11:00",
+   "end": "13:00",
    "recurring": false
   },
   {
@@ -3380,6 +3599,34 @@
   },
   {
    "date": "2026-12-12",
+   "title": "Camino Songs Album Release with Pete Kartsounes",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Sat 6:30 p.m.",
+   "venue": "The Commons Cafe and Taproom",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/camino-songs-album-release-with-pete-kartsounes-at",
+   "start": "18:30",
+   "end": "20:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Bend Contra Dances",
+   "category": "Dance",
+   "group": "Film & Stage",
+   "town": "Bend",
+   "when": "Sat 7 p.m. (+more dates)",
+   "venue": "Pine Forest Grange",
+   "source": "Visit Central Oregon",
+   "link": "https://bendcontra.org/",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-12",
    "title": "Central Oregon Mastersingers: Deck the Halls",
    "category": "Music",
    "group": "Music",
@@ -3410,6 +3657,20 @@
   },
   {
    "date": "2026-12-12",
+   "title": "Comedy Night at Bangers and Brews",
+   "category": "Comedy",
+   "group": "Film & Stage",
+   "town": "Bend",
+   "when": "Sat 7 p.m.",
+   "venue": "Bangers & Brews Westside",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/comedy-night-at-bangers-and-brews",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-12",
    "title": "SFF Presents: Two Runner",
    "category": "Live Music",
    "group": "Music",
@@ -3418,7 +3679,7 @@
    "when": "Sat 7-9:30 p.m.",
    "venue": "The Belfry",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24268896",
+   "link": "https://aftontickets.com/TwoRunner",
    "start": "19:00",
    "end": "21:30",
    "recurring": false
@@ -3521,7 +3782,7 @@
    "when": "Sat-Sun 9-5",
    "venue": "The Old Iron Works",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24345518",
+   "link": "https://theworkhousebend.com/pages/craft-0",
    "recurring": false
   },
   {
@@ -3535,6 +3796,18 @@
    "venue": "Backporch Coffee Roasters (Greenwood)",
    "source": "Source Weekly calendar",
    "link": "https://community.bendsource.com/bend/Event?oid=24392455",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Oregon Guns and More Gun Show",
+   "category": "Show",
+   "group": "Other",
+   "town": "Redmond",
+   "when": "Sat-Sun (+Dec 13)",
+   "venue": "Deschutes County Fair & Expo",
+   "source": "Deschutes County Expo",
+   "link": "https://expo.deschutes.org/events/public",
    "recurring": false
   },
   {
@@ -3728,6 +4001,20 @@
   },
   {
    "date": "2026-12-13",
+   "title": "Funhouse Tour 2: Making Movies & Rizo",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Sun 7 p.m.",
+   "venue": "The Belfry",
+   "source": "Bend Ticket",
+   "link": "https://belfryevents.com/event/funhouse-tour-2-making-movies-rizo/",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-13",
    "title": "Making Movies w/ Rizo",
    "category": "Live Music",
    "group": "Music",
@@ -3783,6 +4070,19 @@
    "recurring": false
   },
   {
+   "date": "2026-12-13",
+   "title": "Upcycled and Recycled Holiday Gift Fair",
+   "category": "Market",
+   "group": "Markets & Seasonal",
+   "town": "Bend",
+   "price": "Free",
+   "when": "Sun noon",
+   "venue": "The Environmental Center",
+   "source": "Visit Bend",
+   "link": "https://envirocenter.org/meet-the-makers-creating-upcycled-recycled-goods-in-central-oregon/",
+   "recurring": false
+  },
+  {
    "title": "Volunteer: Sunriver Nature Center & Observatory",
    "category": "Volunteer / Nature",
    "group": "Outdoors & Snow",
@@ -3799,6 +4099,20 @@
   },
   {
    "date": "2026-12-14",
+   "title": "Birding By Ear",
+   "category": "Nature",
+   "group": "Outdoors & Snow",
+   "town": "Sunriver",
+   "when": "Mon 5:30 p.m.",
+   "venue": "Sunriver Nature Center & Observatory",
+   "source": "Visit Central Oregon",
+   "link": "https://snco.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents",
+   "start": "17:30",
+   "end": "19:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-14",
    "title": "Do You Want to Paint a Snowman? Watercolor",
    "category": "Hands-on / Painting",
    "group": "Other",
@@ -3807,7 +4121,7 @@
    "when": "Mon 5:30-7:30 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397218",
+   "link": "https://www.bendteal.com/event-details/do-you-want-to-paint-a-snowman-watercolor",
    "start": "17:30",
    "end": "19:30",
    "recurring": false
@@ -3837,7 +4151,7 @@
    "when": "Mon 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397220",
+   "link": "https://www.bendteal.com/event-details/lets-paint-your-pet-4",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -3869,6 +4183,18 @@
    "source": "Source Weekly calendar",
    "link": "https://community.bendsource.com/bend/Event?oid=24323691",
    "recurring": false
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Jazz at the Oxford: Patrick Lamb's Holiday Soul",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Mon (+Dec 15)",
+   "venue": "Oxford Hotel",
+   "source": "Visit Central Oregon",
+   "link": "https://www.oxfordcollection.com/hotels/hotel-bend/bend-oregon-hotel/jazz-at-the-oxford",
+   "recurring": true
   },
   {
    "date": "2026-12-14",
@@ -3921,7 +4247,7 @@
    "when": "Tue 3-6 p.m.",
    "venue": "Discovery Corner Plaza",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24366568",
+   "link": "https://discoverywestbend.com/events/december-15-fireside-festivites/",
    "start": "15:00",
    "end": "18:00",
    "recurring": false
@@ -3980,7 +4306,7 @@
    "when": "Tue 6 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414703",
+   "link": "https://www.bendticket.com/e/attack-dog-guests",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -4025,7 +4351,7 @@
    "when": "Tue 6 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414701",
+   "link": "https://www.bendticket.com/e/ignite-year-of-the-cobra",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -4070,7 +4396,7 @@
    "when": "Tue 6:30-7:30 p.m.",
    "venue": "Roundabout Books",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24368245",
+   "link": "https://roundaboutbookshop.com/event/2026-12-15/deschutes-river-history-glenn-voelz",
    "start": "18:30",
    "end": "19:30",
    "recurring": false
@@ -4085,7 +4411,7 @@
    "when": "Tue 6:30-7:30 p.m.",
    "venue": "Hanai Foundation",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24381867",
+   "link": "https://www.lightloveandreiki.com/event-details/winter-stillness-yoga-nidra-reiki-bend",
    "start": "18:30",
    "end": "19:30",
    "recurring": false
@@ -4245,7 +4571,7 @@
    "when": "Wed 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397224",
+   "link": "https://www.bendteal.com/event-details/celebrate-the-masters-jane-austen",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -4260,7 +4586,7 @@
    "when": "Wed 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397228",
+   "link": "https://www.bendteal.com/event-details/central-oregon-landscape-painting-2",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -4555,7 +4881,7 @@
    "link": "https://community.bendsource.com/bend/Event?oid=23786961",
    "start": "18:00",
    "end": "20:00",
-   "recurring": false
+   "recurring": true
   },
   {
    "title": "Suttle Lodge Fireside Concert Series",
@@ -4597,7 +4923,7 @@
    "when": "Thu 6-8 p.m.",
    "venue": "Trailhead Lodge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24386565",
+   "link": "https://www.trailheadlodgebend.com/events-activities/events/winter-social/",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -4612,7 +4938,7 @@
    "when": "Thu 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414705",
+   "link": "https://www.bendticket.com/e/the-alex-lucero-band-guests",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -4683,7 +5009,7 @@
    "when": "Fri 10 a.m.-7 p.m.",
    "venue": "Downtown Sisters",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=23968174",
+   "link": "https://www.sistersartsassociation.org/4th-friday-artwalks",
    "start": "10:00",
    "end": "19:00",
    "recurring": false
@@ -4705,6 +5031,20 @@
   },
   {
    "date": "2026-12-18",
+   "title": "King of Pinot",
+   "category": "Wine",
+   "group": "Other",
+   "town": "Sunriver",
+   "when": "Fri 3 p.m. (+1 date)",
+   "venue": "Sunriver Resort Hearth Room",
+   "source": "Visit Central Oregon",
+   "link": "https://www.sunriverresort.com/things-to-do#!/e/king-of-pinot-e834ae6b",
+   "start": "15:00",
+   "end": "17:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-18",
    "title": "Beginners Wet Felting: Small Bowl",
    "category": "Hands-on / Crafts",
    "group": "Making & Arts",
@@ -4713,7 +5053,21 @@
    "when": "Fri 4-6 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397233",
+   "link": "https://www.bendteal.com/event-details/beginners-wet-felting-small-bowl",
+   "start": "16:00",
+   "end": "18:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Vintage Rendezvous",
+   "category": "Market",
+   "group": "Markets & Seasonal",
+   "town": "Bend",
+   "when": "Fri 4 p.m.",
+   "venue": "Crux Fermentation Project",
+   "source": "Visit Central Oregon",
+   "link": "https://cruxfermentation.com/events",
    "start": "16:00",
    "end": "18:00",
    "recurring": false
@@ -4787,7 +5141,7 @@
    "when": "Fri 5:30 p.m.",
    "venue": "Scalehouse Collaborative",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24337202",
+   "link": "https://scalehouse2026events.eventive.org/schedule/6acd652426a7707d6ae7a90e",
    "start": "17:30",
    "end": "19:30",
    "recurring": false
@@ -4802,7 +5156,7 @@
    "when": "Fri 6:30 p.m. (+Sat Dec 19)",
    "venue": "The Belfry",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414712",
+   "link": "https://belfryevents.com/event/never-come-down-w-skillethead-night-1-seated/",
    "start": "18:30",
    "end": "20:30",
    "recurring": false
@@ -4868,6 +5222,19 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Candlelight Concert: Coldplay vs Imagine Dragons",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri 8:45 p.m.",
+   "source": "Visit Central Oregon",
+   "link": "https://feverup.com/m/775256",
+   "start": "20:45",
+   "end": "22:45",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-18",
    "title": "Blacklight Bingo 18+ Late Show",
    "category": "Games",
    "group": "Social & Networking",
@@ -4888,7 +5255,7 @@
    "when": "Dec 18-20",
    "venue": "Mt. Bachelor",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24381614",
+   "link": "https://www.mtbachelor.com/events-activities/events/events-calendar/dirksen-derby/",
    "recurring": false
   },
   {
@@ -5001,7 +5368,7 @@
    "when": "Sat 6-10 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24378170",
+   "link": "https://www.songofsunset.com/ghost-cut",
    "start": "18:00",
    "end": "22:00",
    "recurring": false
@@ -5075,7 +5442,7 @@
    "when": "Sat 8-9:30 p.m.",
    "venue": "Craft Kitchen and Brewery",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24394811",
+   "link": "https://www.bendticket.com/e/comedy-at-craft-kitchen",
    "start": "20:00",
    "end": "21:30",
    "recurring": false
@@ -5170,7 +5537,7 @@
    "when": "Sun 2-4 p.m. (+one Thu)",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397237",
+   "link": "https://www.bendteal.com/event-details/christmas-tea-party",
    "start": "14:00",
    "end": "16:00",
    "recurring": false
@@ -5315,7 +5682,7 @@
    "when": "Mon 1-3 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397239",
+   "link": "https://www.bendteal.com/event-details/lets-paint-a-winter-scene",
    "start": "13:00",
    "end": "15:00",
    "recurring": false
@@ -5390,7 +5757,7 @@
    "when": "Mon 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397241",
+   "link": "https://www.bendteal.com/event-details/leather-earrings-class-10",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -5819,6 +6186,20 @@
    "recurring": false
   },
   {
+   "date": "2026-12-26",
+   "title": "Almost",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Sat 7 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mcmenamins.com/events/279556-almost",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
    "title": "Bend Adult Volleyball",
    "category": "Sport",
    "group": "Wellness & Fitness",
@@ -5974,7 +6355,21 @@
    "when": "Sun 7 p.m.",
    "venue": "Silver Moon Brewing",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24414716",
+   "link": "https://www.bendticket.com/e/comedy-chaos-dec",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Lava Butte Boys",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Sun 7 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mcmenamins.com/events/280029-lava-butte-boys",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -6070,6 +6465,20 @@
    "end": "19:30"
   },
   {
+   "date": "2026-12-28",
+   "title": "Lilli Worona & John Shipe",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Mon 7 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mcmenamins.com/events/280030-lilli-worona-john-shipe",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
    "title": "Volunteer: Sunriver Nature Center & Observatory",
    "category": "Volunteer / Nature",
    "group": "Outdoors & Snow",
@@ -6138,7 +6547,7 @@
    "when": "Tue 6-8 p.m.",
    "venue": "Volcanic Theatre Pub",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24378090",
+   "link": "https://hoodoo.com/event/wintervention-volcanice-theatre-pub-bend-oregon/",
    "start": "18:00",
    "end": "20:00",
    "recurring": true
@@ -6157,6 +6566,20 @@
    "when": "Tuesdays 6-9 p.m.",
    "start": "18:00",
    "end": "21:00"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "MFG",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Tue 7 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mcmenamins.com/events/280031-mfg",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
   },
   {
    "title": "Volunteer: Sunriver Nature Center & Observatory",
@@ -6242,7 +6665,7 @@
    "when": "Wed 6-8 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397314",
+   "link": "https://www.bendteal.com/event-details/celebrate-the-masters-rudyard-kipling",
    "start": "18:00",
    "end": "20:00",
    "recurring": false
@@ -6307,6 +6730,20 @@
    "recurring": false
   },
   {
+   "date": "2026-12-30",
+   "title": "Skillethead",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Wed 7 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mcmenamins.com/events/280032-skillethead",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
    "title": "Bend Ghost Tours",
    "category": "Tour / History",
    "group": "Talks & Learning",
@@ -6361,7 +6798,7 @@
    "when": "Thu 3-5 p.m.",
    "venue": "Bend Tea and Art Lounge",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397318",
+   "link": "https://www.bendteal.com/event-details/celebrate-the-masters-matisse",
    "start": "15:00",
    "end": "17:00",
    "recurring": false
@@ -6442,6 +6879,20 @@
   },
   {
    "date": "2026-12-31",
+   "title": "Belfry NYE with KOTA DOSA & The Colin Trio",
+   "category": "NYE / Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Thu 8:30 p.m.",
+   "venue": "The Belfry",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/belfry-nye-w-kota-dosa",
+   "start": "20:30",
+   "end": "22:30",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-31",
    "title": "New Year's Eve Bash",
    "category": "NYE",
    "group": "Markets & Seasonal",
@@ -6473,6 +6924,20 @@
   },
   {
    "date": "2026-12-31",
+   "title": "Watkins Glen & Bohdi Mojo",
+   "category": "NYE / Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Thu 9 p.m.",
+   "venue": "McMenamins Old St. Francis",
+   "source": "Visit Central Oregon",
+   "link": "https://parallel44presents.com/events",
+   "start": "21:00",
+   "end": "23:00",
+   "recurring": false
+  },
+  {
+   "date": "2026-12-31",
    "title": "NYE Party w/ The Hasbens & Call Down Thunder",
    "category": "NYE / Live Music",
    "group": "Music",
@@ -6480,7 +6945,21 @@
    "when": "Thu",
    "venue": "Midtown Ballroom",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24387952",
+   "link": "https://www.bendticket.com/e/bend-nye-party-call-down-thunder-the-hasbens",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-01",
+   "title": "The New Year's Nordic Relay",
+   "category": "Sports",
+   "group": "Wellness & Fitness",
+   "town": "Bend",
+   "when": "Fri 10 a.m.",
+   "venue": "Mt. Bachelor Nordic Center",
+   "source": "Visit Central Oregon",
+   "link": "https://www.mtbachelor.com/nordic/events/new-years-relay/",
+   "start": "10:00",
+   "end": "12:00",
    "recurring": false
   },
   {
@@ -6497,6 +6976,20 @@
    "when": "Daily 10 a.m.-3 p.m.",
    "start": "10:00",
    "end": "15:00"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "The Beatles Mystical Experience",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Fri 1 p.m.",
+   "venue": "The Belfry",
+   "source": "Visit Central Oregon",
+   "link": "https://belfryevents.com/event/the-beatles-mystical-experience-live-beatles-new-years-experience/",
+   "start": "13:00",
+   "end": "15:00",
+   "recurring": false
   },
   {
    "title": "Bend Hackers Guild / InfoSec Meetup",
@@ -6611,7 +7104,7 @@
    "when": "Mon 6-8 p.m. (monthly)",
    "venue": "The Barrel Room at Upp Liquids",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24239929",
+   "link": "https://singbend.com/public-rock-choir/",
    "start": "18:00",
    "end": "20:00",
    "recurring": true
@@ -6735,6 +7228,20 @@
   },
   {
    "date": "2027-01-08",
+   "title": "There's No Such Thing as Grunge",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri 7 p.m.",
+   "venue": "Silver Moon Brewing",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/no-such-thing-as-grunge",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-08",
    "title": "AIARE 1 Plus Companion Rescue Course (Jan 8-10)",
    "category": "Outdoors / Avalanche",
    "group": "Outdoors & Snow",
@@ -6744,6 +7251,18 @@
    "source": "Bend Buzz newsletter",
    "link": "https://www.threesistersbackcountry.com/avalanche-courses-list",
    "recurring": false
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Jazz at the Oxford: Gerald Veasley / Karen Briggs",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri (+Jan 9)",
+   "venue": "Oxford Hotel",
+   "source": "Visit Central Oregon",
+   "link": "https://www.oxfordcollection.com/hotels/hotel-bend/bend-oregon-hotel/jazz-at-the-oxford",
+   "recurring": true
   },
   {
    "date": "2027-01-08",
@@ -6759,6 +7278,20 @@
   },
   {
    "date": "2027-01-09",
+   "title": "Pucks, Pop Culture & Penalty Shots: Hockey Trivia Night",
+   "category": "Trivia",
+   "group": "Other",
+   "town": "Bend",
+   "when": "Sat 7 p.m.",
+   "venue": "Silver Moon Brewing",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/pucks-pop-culture-penalty-shots-a-celebration-of-h",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-09",
    "title": "That 90's Band: MTV Unplugged Celebration",
    "category": "Live Music",
    "group": "Music",
@@ -6767,7 +7300,7 @@
    "when": "Sat 7-10 p.m.",
    "venue": "McMenamins Father Luke's Room",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24397123",
+   "link": "https://www.mcmenamins.com/events/279972-that-90s-band-an-mtv-unplugged-celebration",
    "start": "19:00",
    "end": "22:00",
    "recurring": false
@@ -6883,6 +7416,21 @@
    "recurring": false
   },
   {
+   "date": "2027-01-12",
+   "title": "UPP For Debate",
+   "category": "Talk",
+   "group": "Talks & Learning",
+   "town": "Bend",
+   "price": "Free",
+   "when": "Tue 6 p.m.",
+   "venue": "UPP Liquids Barrel Room",
+   "source": "Visit Bend",
+   "link": "https://uppliquids.com/event/upp-for-debate/",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": false
+  },
+  {
    "date": "2027-01-13",
    "title": "Bend ET Expert Lab: Lead from Within, Discover Your Enneagram",
    "category": "Networking / Business",
@@ -6950,7 +7498,7 @@
    "when": "Wed 7-9 p.m. (+more dates)",
    "venue": "Ponderosa Playhouse",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24390680",
+   "link": "https://www.ponderosaplayers.com/event-details/the-phantom-tollbooth-2027-01-14-19-00",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -7037,7 +7585,21 @@
    "when": "Thu 7:30 p.m.",
    "venue": "Tower Theatre",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24194423",
+   "link": "https://www.towertheatre.org/event/jesse-cook---forever-live-tour-1-14-27",
+   "start": "19:30",
+   "end": "21:30",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-14",
+   "title": "To Broadway With Love",
+   "category": "Theater",
+   "group": "Film & Stage",
+   "town": "Bend",
+   "when": "Thu 7:30 p.m. (+3 dates)",
+   "venue": "Cascades Theatrical Company",
+   "source": "Visit Central Oregon",
+   "link": "https://cascadestheatrical.org/production/broadway-musical-revue/",
    "start": "19:30",
    "end": "21:30",
    "recurring": false
@@ -7056,6 +7618,20 @@
    "start": "10:00",
    "end": "12:00",
    "recurring": false
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Nathaniel Talbot",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri 6 p.m.",
+   "venue": "The Open Arts Center",
+   "source": "Visit Central Oregon",
+   "link": "https://www.theopenartscenter.org/events",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": true
   },
   {
    "date": "2027-01-15",
@@ -7082,6 +7658,20 @@
    "venue": "The Domino Room",
    "source": "Midtown Ballroom calendar",
    "link": "https://www.eventbrite.com/e/asher-fulero-friends-featuring-curtis-salgado-at-the-domino-room-tickets-2004962242038",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Ben Rice and the PDX Hustle",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Fri 7 p.m.",
+   "venue": "The Belfry",
+   "source": "Visit Central Oregon",
+   "link": "https://belfryevents.com/event/ben-rice-and-the-pdx-hustle/",
    "start": "19:00",
    "end": "21:00",
    "recurring": false
@@ -7125,6 +7715,20 @@
    "link": "https://www.eventbrite.com/e/2005603428845",
    "start": "14:00",
    "end": "16:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-16",
+   "title": "Stand Up Comedy in Sisters ft. Jake Woodmansee",
+   "category": "Comedy",
+   "group": "Film & Stage",
+   "town": "Sisters",
+   "when": "Sat 6 p.m.",
+   "venue": "Frankie's",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/comedy-in-sisters",
+   "start": "18:00",
+   "end": "20:00",
    "recurring": false
   },
   {
@@ -7194,7 +7798,7 @@
    "when": "Sun 4-5 p.m.",
    "venue": "Unitarian Universalist Fellowship",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24368247",
+   "link": "https://roundaboutbookshop.com/event/2027-01-17/stars-look-home-tj-klune",
    "start": "16:00",
    "end": "17:00",
    "recurring": false
@@ -7261,6 +7865,20 @@
   },
   {
    "date": "2027-01-21",
+   "title": "Doc Monos",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Thu 6 p.m.",
+   "venue": "The Lot",
+   "source": "Visit Central Oregon",
+   "link": "https://www.thelotbend.com/calendar",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": true
+  },
+  {
+   "date": "2027-01-21",
    "title": "The Traveling Wilburys Revue",
    "category": "Music",
    "group": "Music",
@@ -7318,6 +7936,18 @@
   },
   {
    "date": "2027-01-22",
+   "title": "Fractal",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri",
+   "venue": "Silver Moon Brewing",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/fractal",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-22",
    "title": "Mt. Bachelor Cup Race League (5-week team series)",
    "category": "Ski / Racing",
    "group": "Outdoors & Snow",
@@ -7367,9 +7997,23 @@
    "when": "Sat 5:30-10:30 p.m.",
    "venue": "Crosswater Golf Course",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24345596",
+   "link": "https://sunriverstars.org/shows/vintage-hollywood-gala/",
    "start": "17:30",
    "end": "22:30",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-23",
+   "title": "Mark MacKay",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Sat 7 p.m.",
+   "venue": "Silver Moon Brewing",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/mark-mackay",
+   "start": "19:00",
+   "end": "21:00",
    "recurring": false
   },
   {
@@ -7444,6 +8088,20 @@
    "link": "https://dpl.libnet.info/event/17695555",
    "start": "15:00",
    "end": "17:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-24",
+   "title": "Max Gomez",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Sun 7 p.m.",
+   "venue": "The Belfry",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/max-gomez",
+   "start": "19:00",
+   "end": "21:00",
    "recurring": false
   },
   {
@@ -7535,6 +8193,20 @@
   },
   {
    "date": "2027-01-28",
+   "title": "Rick Smith",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Thu 6 p.m.",
+   "venue": "The Lot",
+   "source": "Visit Central Oregon",
+   "link": "https://www.thelotbend.com/calendar",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": true
+  },
+  {
+   "date": "2027-01-28",
    "title": "2027 Backcountry Film Festival",
    "category": "Film / Outdoors / Ski",
    "group": "Outdoors & Snow",
@@ -7621,6 +8293,20 @@
   },
   {
    "date": "2027-01-30",
+   "title": "Comedy Night at High Desert Music Hall",
+   "category": "Comedy",
+   "group": "Film & Stage",
+   "town": "Redmond",
+   "when": "Sat 7 p.m.",
+   "venue": "High Desert Music Hall",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/comedy-night-at-high-desert-music-hall",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-01-30",
    "title": "Steve Poltz",
    "category": "Music",
    "group": "Music",
@@ -7659,7 +8345,7 @@
    "when": "Sun 10 a.m.-1 p.m. (+Jan 10, Feb 21)",
    "venue": "Mt. Bachelor (base of Cloudchaser)",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24380108",
+   "link": "https://www.mtbachelor.com/events-activities/events/events-calendar/sunday-refresh-2/",
    "start": "10:00",
    "end": "13:00",
    "recurring": false
@@ -7719,6 +8405,20 @@
    "venue": "SCP Redmond Hotel",
    "source": "Eventbrite",
    "link": "https://www.eventbrite.com/e/leadership-breakfast-with-shawn-t-daley-tickets-2005832754765",
+   "recurring": false
+  },
+  {
+   "date": "2027-02-04",
+   "title": "The Closed Mic: A Unique Comedy Show",
+   "category": "Comedy",
+   "group": "Film & Stage",
+   "town": "Bend",
+   "when": "Thu 7-9 p.m.",
+   "venue": "UPP Liquids Pub",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/closed-mic",
+   "start": "19:00",
+   "end": "21:00",
    "recurring": false
   },
   {
@@ -7782,6 +8482,20 @@
    "recurring": false
   },
   {
+   "date": "2027-02-06",
+   "title": "Tylor & the Train Robbers",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Sat 7 p.m.",
+   "venue": "Silver Moon Brewing",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/tylor-the-train-robbers",
+   "start": "19:00",
+   "end": "21:00",
+   "recurring": false
+  },
+  {
    "date": "2027-02-07",
    "title": "Bingo Love: Mt. Bachelor National Ski Patrol",
    "category": "Games / Benefit",
@@ -7826,6 +8540,20 @@
   },
   {
    "date": "2027-02-11",
+   "title": "Skinny Dennis",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Thu 6 p.m.",
+   "venue": "The Lot",
+   "source": "Visit Central Oregon",
+   "link": "https://www.thelotbend.com/calendar",
+   "start": "18:00",
+   "end": "20:00",
+   "recurring": true
+  },
+  {
+   "date": "2027-02-11",
    "title": "EDCO Annual Luncheon",
    "category": "Business",
    "group": "Social & Networking",
@@ -7835,6 +8563,18 @@
    "source": "EDCO",
    "link": "https://www.edcoinfo.com/events",
    "recurring": true
+  },
+  {
+   "date": "2027-02-12",
+   "title": "Eurydice",
+   "category": "Theater",
+   "group": "Film & Stage",
+   "town": "Bend",
+   "when": "Fri-Sun through Feb 21",
+   "venue": "Open Space Event Studios",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/https-bendticket-ticketsauce-com-e-eurydice",
+   "recurring": false
   },
   {
    "date": "2027-02-13",
@@ -7876,7 +8616,7 @@
    "when": "Sat 7:30-9 p.m.",
    "venue": "First Presbyterian Church",
    "source": "Source Weekly calendar",
-   "link": "https://community.bendsource.com/bend/Event?oid=24249291",
+   "link": "https://www.highdesertchambermusic.com/hdcm-concert-series",
    "start": "19:30",
    "end": "21:00",
    "recurring": false
@@ -7893,6 +8633,33 @@
    "link": "https://www.eventbrite.com/e/2005670898649",
    "start": "10:00",
    "end": "12:00",
+   "recurring": false
+  },
+  {
+   "date": "2027-02-14",
+   "title": "The Roundabouts Valentines Show at Spoons",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Sisters",
+   "when": "Sun 7:30 p.m.",
+   "venue": "Spoons Restaurant",
+   "source": "Bend Ticket",
+   "link": "https://www.bendticket.com/e/the-roundabouts-valentines-show-at-spoons",
+   "start": "19:30",
+   "end": "21:30",
+   "recurring": false
+  },
+  {
+   "date": "2027-02-14",
+   "title": "Hot Cocoa Run",
+   "category": "Run",
+   "group": "Other",
+   "town": "Bend",
+   "price": "$45",
+   "when": "Sun noon",
+   "venue": "Old Mill District",
+   "source": "Visit Bend",
+   "link": "https://runsignup.com/Race/OR/Bend/BendWinterFestHotCocoaRun",
    "recurring": false
   },
   {
@@ -8041,6 +8808,18 @@
    "start": "19:00",
    "end": "21:00",
    "recurring": false
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Jazz at the Oxford: Haley Reinhart",
+   "category": "Live Music",
+   "group": "Music",
+   "town": "Bend",
+   "when": "Fri (+Feb 20)",
+   "venue": "Oxford Hotel",
+   "source": "Visit Central Oregon",
+   "link": "https://www.oxfordcollection.com/hotels/hotel-bend/bend-oregon-hotel/jazz-at-the-oxford",
+   "recurring": true
   },
   {
    "date": "2027-02-20",
