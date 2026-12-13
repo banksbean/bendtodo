@@ -36,7 +36,9 @@
   .sub { color: var(--muted); font-size: .92rem; flex: 1 1 240px; }
   .sub b { color: var(--ink); font-weight: 600; }
   .filters { position: sticky; top: 0; z-index: 5; background: var(--bg);
-    border-bottom: 1px solid var(--line); }
+    border-bottom: 1px solid var(--line); transition: transform .22s ease; will-change: transform; }
+  .filters.tuck { transform: translateY(calc(-100% - 2px)); }
+  @media (prefers-reduced-motion: reduce) { .filters { transition: none; } }
   .filters .inner { max-width: 920px; margin: 0 auto; padding: 10px 20px 12px;
     display: grid; gap: 8px; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; }
   @media (max-width: 760px) { .filters .inner { grid-template-columns: 1fr 1fr; }
@@ -683,6 +685,26 @@ fetch("events.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   render();
   openFromHash();
 }).catch(() => { $("status").textContent = "Could not load events."; });
+// Tuck the filter bar away while scrolling down; bring it back on any upward scroll.
+(function () {
+  const bar = $("filters");
+  let lastY = Math.max(0, scrollY), ticking = false;
+  const busy = () => {
+    const a = document.activeElement;
+    return (a && bar.contains(a) && a.matches("input[type=search], .msearch"))
+      || [...bar.querySelectorAll(".panel")].some(p => !p.hidden);
+  };
+  function update() {
+    ticking = false;
+    const y = Math.max(0, scrollY), dy = y - lastY;
+    const stuck = y > $("list").offsetTop;
+    if (dy < 0 || !stuck) bar.classList.remove("tuck");
+    else if (dy > 4 && !busy()) bar.classList.add("tuck");
+    if (Math.abs(dy) > 4 || dy < 0) lastY = y;
+  }
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  bar.addEventListener("focusin", () => bar.classList.remove("tuck"));
+})();
 </script>
 </body>
 </html>
